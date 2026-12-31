@@ -1,0 +1,7 @@
+# MMMU validation (900 questions). Score: accuracy.
+benchmark: mmmu
+upscale: 1                       # images at their original size
+mc_prompt: "Answer with the option letter only."
+open_prompt: "Answer the question using a single word or phrase."
+max_new_tokens: 10
+do_sample: false

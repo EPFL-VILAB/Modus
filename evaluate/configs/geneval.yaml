@@ -1,0 +1,11 @@
+# GenEval (553 prompts x 4 images). Score: overall GenEval score.
+benchmark: geneval
+num_images: 4
+resolution: 1024
+cfg_text_scale: 4.0
+cfg_interval: [0.4, 1.0]
+cfg_renorm_type: global
+cfg_renorm_min: 0.0
+timestep_shift: 3.0
+num_timesteps: 50
+seed: 0                          # image n of prompt i uses seed + 1000 * i + n

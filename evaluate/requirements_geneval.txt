@@ -1,0 +1,19 @@
+# Separate environment for scoring GenEval images (object detector + CLIP), as in the original GenEval setup.
+# Python 3.10. On x86-64 with CUDA install torch first, then mmcv-full from OpenMMLab:
+#   pip install torch==2.0.1 torchvision==0.15.2 --index-url https://download.pytorch.org/whl/cu118
+#   pip install numpy==1.26.4 setuptools==69.5.1 wheel
+#   pip install mmcv-full==1.7.2 -f https://download.openmmlab.com/mmcv/dist/cu118/torch2.0/index.html
+#   pip install -r evaluate/requirements_geneval.txt
+torch==2.0.1
+torchvision==0.15.2
+mmcv-full==1.7.2
+mmdet==2.28.2
+open-clip-torch==3.3.0
+clip-benchmark==1.6.2
+numpy==1.26.4
+pandas==2.3.3
+pillow
+scipy
+tqdm
+setuptools==69.5.1
+PyYAML==6.0.2
