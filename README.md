@@ -25,6 +25,7 @@
 
 ## Updates
 
+- Released [evaluation scripts](evaluate/) for MMMU, RefCOCO, DIODE, NYUv2 and GenEval.
 - **2026/10** — Added the optional **MODUS-Hunyuan** inference backend and checkpoint.
 - **2026/07** — 🔥 Initial release: inference & training code, [model weights](https://huggingface.co/EPFL-VILAB/MODUS), the [MODUS-15Modality dataset](https://huggingface.co/datasets/epfl-vilab-modus/MODUS-15Modality), and an interactive [demo](https://huggingface.co/spaces/EPFL-VILAB/MODUS).
 

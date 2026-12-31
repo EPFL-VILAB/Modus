@@ -1,0 +1,2 @@
+1ce44818a4da9d84d1a441484d9ec65e5cf9f22a13a6bf0bb28f1b06c31b4068  models/modus/model.safetensors
+afc8e28272cd15db3919bacdb6918ce9c1ed22e96cb12c4d5ed0fba823529e38  models/modus/ae.safetensors

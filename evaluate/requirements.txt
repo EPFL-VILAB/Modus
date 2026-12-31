@@ -1,0 +1,6 @@
+# Extra packages for evaluate/, installed on top of the repository's requirements.txt.
+datasets==2.14.7         # MMMU and RefCOCO loading
+fsspec==2023.10.0        # version that works with datasets 2.14.7
+pyyaml==6.0.2            # config files
+tabulate==0.9.0          # Marigold depth / normals evaluation scripts
+omegaconf>=2.3.0,<2.4         # Marigold depth / normals evaluation scripts (also pulled in by hydra-core)

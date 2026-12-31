@@ -1,0 +1,12 @@
+# NYUv2 test (654 images). Score: mean angular error (Marigold eval).
+benchmark: dense
+dataset: nyuv2_normals
+target: normal
+cfg_text_scale: 1.0              # no classifier-free guidance
+cfg_img_scale: 1.0
+cfg_interval: [0.0, 1.0]
+cfg_renorm_type: text_channel
+cfg_renorm_min: 0.0
+timestep_shift: 3.0
+num_timesteps: 50
+seed: 0                          # reset before every image

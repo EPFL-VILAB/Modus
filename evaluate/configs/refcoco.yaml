@@ -1,0 +1,7 @@
+# RefCOCO val (10,834 expressions). Score: accuracy at IoU >= 0.5.
+benchmark: refcoco
+resize: [square, 512]            # image resized to 512 x 512 before inference
+prompt_prefix: "[start grounding the phrase] "
+max_new_tokens: 1000
+do_sample: false
+cfg_text_scale: 1.0
